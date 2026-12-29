@@ -17,7 +17,7 @@ hr{margin:3em 0}.muted{color:#667}
 <p class="muted">App：白噪音（Android，套件名 com.hearthforge.sleep）｜開發者：Hearthforge Studio（個人開發者）｜生效日：2026-12-30｜回饋伺服器位置：台灣｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a>｜<a href="#en">English</a></p>
 
 <h2>一句話</h2>
-<p>你的睡眠紀錄、錄音和設定全部只存在你的手機上，我們拿不到。App 不需要帳號、沒有廣告、沒有分析或追蹤工具。會離開手機、送到我們這邊的只有一種：你自己在「設定 → 回報問題／建議」按「送出」的那一則回饋（見「你主動送出的回饋」）。</p>
+<p>你的睡眠紀錄、錄音和設定全部只存在你的手機上，我們拿不到。App 不需要帳號、沒有廣告、沒有分析或追蹤工具。會離開手機、送到我們這邊的只有兩種，而且都要你自己按「送出」：①「設定 → 回報問題／建議」的回饋（見「你主動送出的回饋」）；②進階版「AI 睡眠教練」的提問，連同最近幾晚的摘要數字（見「AI 睡眠教練」）。如果你在設定頁選了城市，App 會向挪威氣象局取當晚預報，只送城市座標（見「天氣與睡眠」）。</p>
 <p>另外兩件由 Google 處理、不經過我們的事：訂閱付款（Google Play），以及 Android 系統備份（見「Android 系統備份」）。</p>
 
 <h2>App 在手機上處理哪些資料</h2>
@@ -39,6 +39,12 @@ hr{margin:3em 0}.muted{color:#667}
 <li>App 版本、Android 版本、手機型號、語系。</li>
 </ul>
 <p>不會附上睡眠紀錄、錄音、Health Connect 資料、廣告 ID 或任何裝置識別碼。資料經加密連線（HTTPS）送到我們設在台灣的回饋伺服器，只用來修問題、改進 App 和回覆你。伺服器會用你的 IP 位址計算當天送出的次數以防濫用，這個計數只放在記憶體、每天清空，IP 不會寫進檔案，也不會跟回饋內容存在一起。回饋會保存到我們不再需要它來改進 App 為止，你可以隨時要求刪除。我們不出售、不用於廣告、不提供給第三方。</p>
+
+<h2>AI 睡眠教練（進階功能，選用）</h2>
+<p>只有在你打開教練畫面、按下送出時才會傳送。送出的內容是：你的問題（最多 500 字），以及最近最多 7 晚的摘要數字（日期、上床與起床時間、睡眠分數，睡眠、清醒、淺眠、深眠、打鼾、入睡所花的分鐘數、你選的標籤與起床心情），和 Google Play 購買憑證。畫面上送出前會列出要送哪些數字。資料經 HTTPS 送到我們的伺服器，再交給 Google Gemini 產生回答；不會送出錄音或逐段的原始感測資料。購買憑證只用來向 Google Play 確認訂閱有效。伺服器的紀錄只記每次請求的時間、結果代碼、耗時、購買憑證的不可還原雜湊前 16 碼，以及這次有沒有扣每日次數；不記你的問題、回答、睡眠數字、憑證原文或 IP 位址。紀錄保留 12 個月後刪除。回答不會存在伺服器上。</p>
+
+<h2>天氣與睡眠（選用）</h2>
+<p>城市從 App 內建的清單選，選的時候不連網（清單來自 GeoNames，CC BY 4.0）。選了城市後，每次開始睡眠追蹤時，App 會向挪威氣象局（MET Norway，api.met.no）取一次當晚的天氣預報，只送出城市座標（四捨五入到小數兩位，約 1 公里），以及標示 App 名稱與版本的 User-Agent；不送帳號、裝置識別碼、定位或睡眠資料，也不經過我們的伺服器。預報與每晚的天氣結果只存在你的手機上。沒選城市就完全不連網。天氣資料來自 MET Norway（CC BY 4.0）。</p>
 
 <h2>Android 系統備份</h2>
 <p>如果你在手機開了 Android 系統備份，Android 會把 App 資料（睡眠紀錄、設定與我的最愛；<b>夜間錄音片段不在備份範圍</b>，只留在這支手機）加密備份到<b>你自己的</b> Google 帳戶，換手機時可以還原。這是 Android 與 Google 的功能，備份不會送到我們這邊，我們也看不到；不想備份可以在系統設定關閉。</p>
@@ -63,7 +69,7 @@ hr{margin:3em 0}.muted{color:#667}
 <p>進階版是透過 Google Play 購買的訂閱。付款由 Google Play 處理，本 App 和我們都拿不到你的姓名、付款方式或卡號；App 只在手機上記住「是否已訂閱」與方案。我們沒有自己的帳號系統或付款伺服器。Google 怎麼處理購買資料，見 Google 隱私權政策。</p>
 
 <h2>第三方與分享</h2>
-<p>我們不出售、不分享你的資料。App 沒有廣告 SDK，也沒有分析或當機回報 SDK。唯一有關的第三方是 Google（Google Play 付款、Android 系統備份、Health Connect），都是你手機上的 Google 服務，依 Google 的隱私權政策處理。</p>
+<p>我們不出售、不分享你的資料。App 沒有廣告 SDK，也沒有分析或當機回報 SDK。有關的第三方：Google（Google Play 付款、Android 系統備份、Health Connect，都是你手機上的 Google 服務，依 Google 的隱私權政策處理；AI 睡眠教練的回答由我們的伺服器交給 Google Gemini API 產生，Gemini 是代我們處理的服務供應商）；挪威氣象局 MET Norway（只在你選了城市時收到城市座標）。</p>
 
 <h2>兒童</h2>
 <p>本 App 不以兒童為對象，也不會刻意收集兒童資料。</p>
@@ -89,7 +95,7 @@ hr{margin:3em 0}.muted{color:#667}
 <p class="muted">App: White Noise (Android, package com.hearthforge.sleep) | Developer: Hearthforge Studio (individual developer) | Effective date: 2026-12-30 | Feedback server location: Taiwan | Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
 
 <h2>In short</h2>
-<p>Your sleep records, recordings and settings stay on your phone; we cannot access them. The app needs no account and has no ads, no analytics and no tracking. Only one thing is ever sent to us: a report or suggestion that you write and send yourself from Settings → Report a problem / suggestion (see "Feedback you send").</p>
+<p>Your sleep records, recordings and settings stay on your phone; we cannot access them. The app needs no account and has no ads, no analytics and no tracking. Only two things are ever sent to us, and only when you tap send: a report or suggestion from Settings → Report a problem / suggestion (see "Feedback you send"), and, in Premium, a question to the AI Sleep Coach together with summary numbers from your recent nights (see "AI Sleep Coach"). If you set a city, the app fetches that night's forecast from MET Norway, sending only the city's coordinates (see "Weather and sleep").</p>
 <p>Two other things are handled by Google and never pass through us: subscription payments (Google Play) and Android system backup (see "Android system backup").</p>
 
 <h2>Data processed on your device</h2>
@@ -111,6 +117,12 @@ hr{margin:3em 0}.muted{color:#667}
 <li>app version, Android version, phone model and language.</li>
 </ul>
 <p>No sleep records, recordings, Health Connect data, advertising ID or device identifiers are attached. The data is sent over an encrypted connection (HTTPS) to our feedback server in Taiwan and is used only to fix problems, improve the app and reply to you. The server uses your IP address to count submissions per day to prevent abuse; that counter lives in memory only and is cleared daily. The IP address is not written to disk and is not stored with your feedback. Feedback is kept until we no longer need it to improve the app, and you can ask us to delete it at any time. It is never sold, used for advertising or given to third parties.</p>
+
+<h2>AI Sleep Coach (Premium, optional)</h2>
+<p>Nothing is sent unless you open the coach screen and tap send. When you do, the app sends your question (up to 500 characters), summary numbers for up to your last 7 nights (date, bed and wake times, sleep score, minutes asleep, awake, in light and deep sleep, snoring and to fall asleep, the tags you chose and your wake-up mood), and your Google Play purchase token. The screen lists the numbers before you send. The data goes over HTTPS to our server, which passes it to Google Gemini to generate an answer. No recordings or raw sensor data are sent. The purchase token is used only to confirm your subscription with Google Play. Our server log records only the time, result code and duration of each request, the first 16 characters of a one-way hash of the purchase token, and whether the request counted toward your daily limit. It does not store your question, the answer, your sleep numbers, the token itself or your IP address. Logs are deleted after 12 months.</p>
+
+<h2>Weather and sleep (optional)</h2>
+<p>You pick a city from a list built into the app (from GeoNames, CC BY 4.0); picking one needs no internet connection. Once a city is set, each time you start sleep tracking the app requests that night's forecast once from the Norwegian Meteorological Institute (MET Norway, api.met.no). It sends only the city's coordinates, rounded to two decimals (about 1 km), plus a User-Agent naming the app and its version. No account, device identifier, location or sleep data is sent, and the request does not pass through our server. The forecast and each night's weather result stay on your device. If no city is set, nothing is sent. Weather data: MET Norway (CC BY 4.0).</p>
 
 <h2>Android system backup</h2>
 <p>If Android system backup is turned on, Android encrypts and backs up the app's data (sleep records, settings and favorites; <b>night recording clips are excluded</b> and stay on this phone only) to <b>your own</b> Google account so it can be restored on a new phone. This is an Android / Google feature. The backup is not sent to us and we cannot see it. You can turn backup off in system settings.</p>
@@ -135,7 +147,7 @@ hr{margin:3em 0}.muted{color:#667}
 <p>Premium is a subscription bought through Google Play. Payments are processed by Google Play; neither the app nor we receive your name, payment method or card number. The app only remembers on your phone whether you are subscribed and to which plan. We run no account system and no payment server. See Google's Privacy Policy for how Google handles purchase data.</p>
 
 <h2>Third parties and sharing</h2>
-<p>We do not sell or share your data. The app contains no advertising SDK and no analytics or crash-reporting SDK. The only third party involved is Google (Google Play payments, Android system backup, Health Connect), all Google services on your own phone, governed by Google's Privacy Policy.</p>
+<p>We do not sell or share your data. The app contains no advertising SDK and no analytics or crash-reporting SDK. Third parties involved: Google (Google Play payments, Android system backup and Health Connect, all Google services on your own phone governed by Google's Privacy Policy; AI Sleep Coach answers are generated by our server through the Google Gemini API, a service provider acting on our behalf), and MET Norway (receives city coordinates only if you set a city).</p>
 
 <h2>Children</h2>
 <p>This app is not directed at children and does not knowingly collect children's data.</p>
