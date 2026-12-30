@@ -17,7 +17,7 @@ hr{margin:3em 0}.muted{color:#667}
 <p class="muted">App：白噪音（Android，套件名 com.hearthforge.sleep）｜開發者：Hearthforge Studio（個人開發者）｜生效日：2026-12-30｜回饋伺服器位置：台灣｜聯絡信箱：<a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a>｜<a href="#en">English</a></p>
 
 <h2>一句話</h2>
-<p>你的睡眠紀錄、錄音和設定全部只存在你的手機上，我們拿不到。App 不需要帳號、沒有廣告、沒有分析或追蹤工具。會離開手機、送到我們這邊的只有兩種，而且都要你自己按「送出」：①「設定 → 回報問題／建議」的回饋（見「你主動送出的回饋」）；②進階版「AI 睡眠教練」的提問，連同最近幾晚的摘要數字（見「AI 睡眠教練」）。如果你在設定頁選了城市，App 會向挪威氣象局取當晚預報，只送城市座標（見「天氣與睡眠」）。</p>
+<p>你的睡眠紀錄、錄音和設定全部只存在你的手機上，我們拿不到。App 不需要帳號、沒有分析或追蹤工具；廣告只有一種：免費版裡你自己按「看一則廣告」才會播放的獎勵廣告（由 Google AdMob 提供，見「廣告（免費版）」），不會跳出任何你沒按的廣告。會離開手機、送到我們這邊的只有兩種，而且都要你自己按「送出」：①「設定 → 回報問題／建議」的回饋（見「你主動送出的回饋」）；②進階版「AI 睡眠教練」的提問，連同最近幾晚的摘要數字（見「AI 睡眠教練」）。如果你在設定頁選了城市，App 會向挪威氣象局取當晚預報，只送城市座標（見「天氣與睡眠」）。</p>
 <p>另外兩件由 Google 處理、不經過我們的事：訂閱付款（Google Play），以及 Android 系統備份（見「Android 系統備份」）。</p>
 
 <h2>App 在手機上處理哪些資料</h2>
@@ -58,7 +58,8 @@ hr{margin:3em 0}.muted{color:#667}
 <li><b>開機後執行</b>：手機重新開機後把你設好的鬧鐘和就寢提醒重新排上。</li>
 <li><b>震動、防止手機休眠</b>：鬧鐘震動；播放與追蹤期間保持運作。</li>
 <li><b>Health Connect 讀寫睡眠</b>：見上表。不授權也能使用其他所有功能。</li>
-<li><b>網路</b>：用來送出你的回饋，以及透過 Google Play 處理訂閱。聲音都內建在 App 裡，離線可以播放。</li>
+<li><b>廣告 ID</b>（<code>com.google.android.gms.permission.AD_ID</code>）：由 Google Mobile Ads SDK 使用，只在免費版載入廣告時讀取；可在系統設定重設或刪除。</li>
+<li><b>網路</b>：用來送出你的回饋、透過 Google Play 處理訂閱，以及免費版載入廣告。聲音都內建在 App 裡，離線可以播放。</li>
 </ul>
 <p>麥克風、通知、Health Connect 權限都可以拒絕，之後也能在系統設定關閉。</p>
 
@@ -69,7 +70,12 @@ hr{margin:3em 0}.muted{color:#667}
 <p>進階版是透過 Google Play 購買的訂閱。付款由 Google Play 處理，本 App 和我們都拿不到你的姓名、付款方式或卡號；App 只在手機上記住「是否已訂閱」與方案。我們沒有自己的帳號系統或付款伺服器。Google 怎麼處理購買資料，見 Google 隱私權政策。</p>
 
 <h2>第三方與分享</h2>
-<p>我們不出售、不分享你的資料。App 沒有廣告 SDK，也沒有分析或當機回報 SDK。有關的第三方：Google（Google Play 付款、Android 系統備份、Health Connect，都是你手機上的 Google 服務，依 Google 的隱私權政策處理；AI 睡眠教練的回答由我們的伺服器交給 Google Gemini API 產生，Gemini 是代我們處理的服務供應商）；挪威氣象局 MET Norway（只在你選了城市時收到城市座標）。</p>
+<p>我們不出售你的資料。App 沒有分析或當機回報 SDK；唯一的第三方 SDK 是免費版用的 Google Mobile Ads（AdMob），它收集的資料見「廣告（免費版）」。有關的第三方：Google（Google Play 付款、Android 系統備份、Health Connect，都是你手機上的 Google 服務，依 Google 的隱私權政策處理；AI 睡眠教練的回答由我們的伺服器交給 Google Gemini API 產生，Gemini 是代我們處理的服務供應商）；挪威氣象局 MET Norway（只在你選了城市時收到城市座標）。</p>
+
+<h2>廣告（免費版）</h2>
+<p>免費版在「聲音」裡含進階聲音的分類頁頂端、以及進階版介紹頁最下面，有一顆「看一則廣告」按鈕：看完一則，進階聲音與混音可以用 24 小時（7 天內最多 3 次）。廣告只有你按了這顆按鈕才會播放，而且一律靜音開始；App 沒有橫幅、插頁、開啟時的廣告，也不在播放、追蹤睡眠、鬧鐘或報告畫面放廣告。訂閱進階版後按鈕不再出現，App 也不再向 AdMob 請求廣告。</p>
+<p>為了讓按鈕只在廣告準備好時出現，你打開上面那兩個畫面時，App 會先初始化 Google Mobile Ads SDK 並預先載入一則廣告。這時 Google 的 SDK 會直接從你的手機收集並傳給 Google：廣告 ID 等裝置識別碼、IP 位址（用來推估大概位置，例如城市層級）、你和廣告的互動（看到、點擊）、App 的診斷與效能資料（例如當機紀錄）。Google 用這些資料投放與衡量廣告、防止詐欺與濫用，也可能依你的設定顯示個人化廣告。這些資料不經過我們的伺服器，我們拿不到；你的睡眠紀錄、錄音、Health Connect 資料都不會交給廣告系統，也不會用來挑選廣告。Google 怎麼使用這些資料，見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站與應用程式的資料</a>與 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p>
+<p>你可以這樣控制：在手機「設定 → Google → 廣告」（或「設定 → 隱私權 → 廣告」）重設或刪除廣告 ID，刪除後就不會收到個人化廣告；歐洲經濟區、英國與瑞士的使用者第一次要載入廣告前會看到同意表單，之後可在 App「設定 → 廣告隱私選項」隨時更改；或者不按「看一則廣告」、訂閱進階版。</p>
 
 <h2>兒童</h2>
 <p>本 App 不以兒童為對象，也不會刻意收集兒童資料。</p>
@@ -95,7 +101,7 @@ hr{margin:3em 0}.muted{color:#667}
 <p class="muted">App: White Noise (Android, package com.hearthforge.sleep) | Developer: Hearthforge Studio (individual developer) | Effective date: 2026-12-30 | Feedback server location: Taiwan | Contact: <a href="mailto:wuc623@gmail.com">wuc623@gmail.com</a></p>
 
 <h2>In short</h2>
-<p>Your sleep records, recordings and settings stay on your phone; we cannot access them. The app needs no account and has no ads, no analytics and no tracking. Only two things are ever sent to us, and only when you tap send: a report or suggestion from Settings → Report a problem / suggestion (see "Feedback you send"), and, in Premium, a question to the AI Sleep Coach together with summary numbers from your recent nights (see "AI Sleep Coach"). If you set a city, the app fetches that night's forecast from MET Norway, sending only the city's coordinates (see "Weather and sleep").</p>
+<p>Your sleep records, recordings and settings stay on your phone; we cannot access them. The app needs no account and has no analytics or tracking. The only ads are rewarded ads in the free version that play only when you tap “Watch an ad” yourself (provided by Google AdMob, see “Ads (free version)”); no ad ever pops up on its own. Only two things are ever sent to us, and only when you tap send: a report or suggestion from Settings → Report a problem / suggestion (see "Feedback you send"), and, in Premium, a question to the AI Sleep Coach together with summary numbers from your recent nights (see "AI Sleep Coach"). If you set a city, the app fetches that night's forecast from MET Norway, sending only the city's coordinates (see "Weather and sleep").</p>
 <p>Two other things are handled by Google and never pass through us: subscription payments (Google Play) and Android system backup (see "Android system backup").</p>
 
 <h2>Data processed on your device</h2>
@@ -136,7 +142,8 @@ hr{margin:3em 0}.muted{color:#667}
 <li><b>Run at startup</b>: re-schedules your alarms and bedtime reminder after the phone restarts.</li>
 <li><b>Vibration, prevent phone from sleeping</b>: alarm vibration; keeps playback and tracking running.</li>
 <li><b>Health Connect sleep read/write</b>: see the table above. All other features work without it.</li>
-<li><b>Internet</b>: used to send your feedback and for subscriptions through Google Play. All sounds are bundled in the app and play offline.</li>
+<li><b>Advertising ID</b> (<code>com.google.android.gms.permission.AD_ID</code>): used by the Google Mobile Ads SDK, read only when the free version loads an ad; you can reset or delete it in system settings.</li>
+<li><b>Internet</b>: used to send your feedback, for subscriptions through Google Play, and to load ads in the free version. All sounds are bundled in the app and play offline.</li>
 </ul>
 <p>You can decline the microphone, notification and Health Connect permissions, and turn them off later in system settings.</p>
 
@@ -147,7 +154,12 @@ hr{margin:3em 0}.muted{color:#667}
 <p>Premium is a subscription bought through Google Play. Payments are processed by Google Play; neither the app nor we receive your name, payment method or card number. The app only remembers on your phone whether you are subscribed and to which plan. We run no account system and no payment server. See Google's Privacy Policy for how Google handles purchase data.</p>
 
 <h2>Third parties and sharing</h2>
-<p>We do not sell or share your data. The app contains no advertising SDK and no analytics or crash-reporting SDK. Third parties involved: Google (Google Play payments, Android system backup and Health Connect, all Google services on your own phone governed by Google's Privacy Policy; AI Sleep Coach answers are generated by our server through the Google Gemini API, a service provider acting on our behalf), and MET Norway (receives city coordinates only if you set a city).</p>
+<p>We do not sell your data. The app has no analytics or crash-reporting SDK; the only third-party SDK is Google Mobile Ads (AdMob), used in the free version, and what it collects is described in “Ads (free version)”. Third parties involved: Google (Google Play payments, Android system backup and Health Connect, all Google services on your own phone governed by Google's Privacy Policy; AI Sleep Coach answers are generated by our server through the Google Gemini API, a service provider acting on our behalf), and MET Norway (receives city coordinates only if you set a city).</p>
+
+<h2>Ads (free version)</h2>
+<p>In the free version there is a “Watch an ad” button at the top of sound categories that contain Premium sounds and at the bottom of the Premium page: watch one ad and Premium sounds and mixes are unlocked for 24 hours (up to 3 times in 7 days). An ad plays only when you tap that button, and it always starts muted. The app has no banner, interstitial or app-open ads, and never shows ads on the playback, sleep-tracking, alarm or report screens. Once you subscribe to Premium the button disappears and the app stops requesting ads from AdMob.</p>
+<p>So that the button only appears when an ad is ready, when you open one of those two screens the app initializes the Google Mobile Ads SDK and preloads one ad. At that point Google’s SDK collects directly from your phone and sends to Google: device identifiers such as the advertising ID, your IP address (used to estimate approximate location, e.g. city level), your interactions with ads (views, taps), and app diagnostics and performance data (e.g. crash logs). Google uses this data to serve and measure ads, prevent fraud and abuse, and, depending on your settings, to show personalized ads. This data does not pass through our servers and we cannot access it; your sleep records, recordings and Health Connect data are never given to the ad system or used to choose ads. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>Your controls: reset or delete your advertising ID in your phone’s Settings → Google → Ads (or Settings → Privacy → Ads); once deleted you will not get personalized ads. Users in the EEA, UK and Switzerland see a consent form before the first ad is loaded and can change their choice at any time in the app under Settings → Ad privacy options. Or simply never tap “Watch an ad”, or subscribe to Premium.</p>
 
 <h2>Children</h2>
 <p>This app is not directed at children and does not knowingly collect children's data.</p>
